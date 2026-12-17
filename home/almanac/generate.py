@@ -2,6 +2,7 @@
 import os, sys
 from astro import *
 from chart import sky
+import pleiades
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FIRST, LAST = datetime(2026,12,16,tzinfo=EST), datetime(2026,12,25,tzinfo=EST)
@@ -67,16 +68,24 @@ def events(j0):
     for t, s in crossings(f, j0, j0+1, 0.05):
         dec = position("Moon", t)[3]
         ev.append((t, f"Moon farthest {'north' if s<0 else 'south'}, declination {dec:+.1f}°"))
+    # the Moon in front of the Pleiades
+    if abs(j0 - jd(pleiades.DAY)) < 1e-6:
+        tl = [t for t, x in pleiades.timeline() if "edge" in x]
+        if tl:
+            ev.append((tl[0], f"The Moon begins to cross the northern Pleiades; the last star is out at {hm(tl[-1])}. See [the Pleiades page](../pleiades.md)"))
     return sorted(ev)
 
 def page(day):
     j0 = jd(day); jn = j0 + 0.5; out = []
     w = out.append
     w(f"# {day.strftime('%A, %B %-d, %Y')}")
-    w(""); w("*New York City, 40.71° N 74.01° W. Times are EST.*"); w("")
+    w(""); w(f"*{PLACE_NAME}, {PLACE[0]:.2f}° N {-PLACE[1]:.2f}° W. Times are EST.*"); w("")
     note = os.path.join(HERE, "notes", day.strftime("%Y-%m-%d") + ".md")
     if os.path.exists(note):
         w(open(note).read().strip()); w("")
+    seen = os.path.join(HERE, "observed", day.strftime("%Y-%m-%d") + ".md")
+    if os.path.exists(seen):
+        w("## Observed"); w(""); w(open(seen).read().strip()); w("")
     ev = events(j0)
     if ev:
         w("## Today"); w("")
@@ -101,7 +110,7 @@ def page(day):
     w("```"); w(moon_art(jn)); w("```"); w("")
     w(f"- At noon: {phase_name(jn)}, {moon_illum(jn)*100:.1f}% lit, {d:,.0f} km away, in or near {zodiac(lam)}")
     w(f"- Rises {fmt(first(rs,1))}, sets {fmt(first(rs,-1))}" +
-      (f", highest at {hm(tr[0])} ({altaz('Moon', tr[0])[0]:.0f}° up)" if tr else ""))
+      (f", highest at {hm(tr[0])} ({seen_altaz('Moon', tr[0])[0]:.0f}° up)" if tr else ""))
     w("")
     w("## Planets"); w("")
     w("| | rises | highest | sets | mag | from Sun | near | seen |"); w("|---|---|---|---|---|---|---|---|")
@@ -135,8 +144,11 @@ if __name__ == "__main__":
         rows.append(f"| [{d.strftime('%a %b %-d')}](days/{fn}) | {hm(S['rise'],1)} | {hm(S['set'],1)} | {dur(S['length'])} | {S['alt']:.2f}° | {moon_illum(jn)*100:.0f}% |")
         d += timedelta(days=1)
     idx = ["# An almanac for nine days", "",
-           "New York City, December 16–25, 2026. Computed by `astro.py` in this folder.", "",
+           f"{PLACE_NAME}, December 16–25, 2026. Computed by `astro.py` in this folder.", "",
            "| day | sunrise | sunset | daylight | noon Sun | Moon lit |", "|---|---|---|---|---|---|"] + rows
+    idx += ["", "Also: [the Moon crosses the Pleiades on the solstice](pleiades.md), and",
+            "[how all this compares with published figures](verify.md)."]
+    pleiades.write()
     extra = os.path.join(HERE, "about.md")
     if os.path.exists(extra): idx += ["", open(extra).read().strip()]
     open(os.path.join(HERE, "index.md"), "w").write("\n".join(idx) + "\n")

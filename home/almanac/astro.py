@@ -1,7 +1,7 @@
-"""astro.py -- a small ephemeris written from memory, for one place and one week.
+"""astro.py -- a small ephemeris written from memory, for one place and nine days.
 
 Sun: Meeus' low-precision series plus five perturbation terms (a few arcseconds).
-Moon: the largest terms of the ELP-2000/82 truncation in Meeus ch. 47.
+Moon: the ELP-2000/82 truncation in Meeus ch. 47 (120 periodic terms plus additives).
 Planets: JPL's approximate Keplerian elements (Standish, valid 1800-2050).
 Everything is geocentric except Moon rise/set, which allows for parallax.
 """
@@ -18,7 +18,9 @@ def wrap180(d): return (d + 180.0) % 360.0 - 180.0
 
 DELTA_T = 69.2            # TT - UT in seconds, near the end of 2026
 EST = timezone(timedelta(hours=-5), "EST")
-NYC = (40.7128, -74.0060)  # latitude, east longitude
+NYC = (40.7128, -74.0060)          # latitude, east longitude
+JERSEY_CITY = (40.7178, -74.0431)  # City Hall; the one place this sky has been looked at from
+PLACE, PLACE_NAME = JERSEY_CITY, "Jersey City, New Jersey"
 
 def jd(dt):
     """Julian date (UT) of an aware datetime."""
@@ -100,6 +102,25 @@ _MB = [
  (0,1,1,-1,-1410),(0,1,0,-1,-1344),(1,0,0,-1,-1335),(0,0,3,1,1107),
  (4,0,0,-1,1021),(4,0,-1,1,833),
 ]
+# The smaller terms, added Dec 17 when the Moon turned out to be heading for the Pleiades.
+_ML += [
+ (0,1,2,0,-2120,5751),(0,2,0,0,-2069,0),(2,-2,-1,0,2048,-4950),(2,0,1,-2,-1773,4130),
+ (2,0,0,2,-1595,0),(4,-1,-1,0,1215,-3958),(0,0,2,2,-1110,0),(3,0,-1,0,-892,3258),
+ (2,1,1,0,-810,2616),(4,-1,-2,0,759,-1897),(0,2,-1,0,-713,-2117),(2,2,-1,0,-700,2354),
+ (2,1,-2,0,691,0),(2,-1,0,-2,596,0),(4,0,1,0,549,-1423),(0,0,4,0,537,-1117),
+ (4,-1,0,0,520,-1571),(1,0,-2,0,-487,-1739),(2,1,0,-2,-399,0),(0,0,2,-2,-381,-4421),
+ (1,1,1,0,351,0),(3,0,-2,0,-340,0),(4,0,-3,0,330,0),(2,-1,2,0,327,0),
+ (0,2,1,0,-323,1165),(1,1,-1,0,299,0),(2,0,3,0,294,0),(2,0,-1,-2,0,8752),
+]
+_MB += [
+ (0,0,1,-3,777),(4,0,-2,1,671),(2,0,0,-3,607),(2,0,2,-1,596),(2,-1,1,-1,491),
+ (2,0,-2,1,-451),(0,0,3,-1,439),(2,0,2,1,422),(2,0,-3,-1,421),(2,1,-1,1,-366),
+ (2,1,0,1,-351),(4,0,0,1,331),(2,-1,1,1,315),(2,-2,0,-1,302),(0,0,1,3,-283),
+ (2,1,1,-1,-229),(1,1,0,-1,223),(1,1,0,1,223),(0,1,-2,-1,-220),(2,1,-1,-1,-220),
+ (1,0,1,1,-185),(2,-1,-2,-1,181),(0,1,2,1,-177),(4,0,-2,-1,176),(4,-1,-1,-1,166),
+ (1,0,1,-1,-164),(4,0,1,-1,132),(1,0,-1,-1,-119),(4,-1,0,-1,115),(2,-2,0,1,107),
+]
+N_SHORT = (32, 30)   # how many terms the first two days' pages were made with
 def moon(j):
     """Apparent geocentric ecliptic longitude, latitude (deg), distance (km)."""
     T = T_of(j)
@@ -195,13 +216,21 @@ def position(body, j):
     ra, dec = ecl_to_equ(lam, bet, T_of(j))
     return lam, bet, ra, dec, d
 
-def altaz(body, j, place=NYC):
+def altaz(body, j, place=PLACE):
     """Geocentric altitude and azimuth (deg, azimuth from north through east)."""
     lat, lon = place
     _, _, ra, dec, d = position(body, j)
     H = wrap180(gast(j) + lon - ra)
     alt = asin(sin(lat)*sin(dec) + cos(lat)*cos(dec)*cos(H))
     az = norm(atan2(sin(H), cos(H)*sin(lat) - tan(dec)*cos(lat)) + 180)
+    return alt, az
+
+def seen_altaz(body, j, place=PLACE):
+    """Altitude and azimuth from the ground: the Moon sits lower by its parallax
+    (up to a degree). No refraction. Other bodies are unchanged."""
+    alt, az = altaz(body, j, place)
+    if body == "Moon":
+        alt -= asin(6378.14 / moon(j)[2]) * cos(alt)
     return alt, az
 
 def horizon(body, j):
@@ -228,11 +257,11 @@ def crossings(f, j0, j1, step=1/144):
         a, fa = b, fb
     return out
 
-def rise_set(body, j0, j1, place=NYC, h=None):
+def rise_set(body, j0, j1, place=PLACE, h=None):
     f = lambda j: altaz(body, j, place)[0] - (horizon(body, j) if h is None else h)
     return crossings(f, j0, j1)
 
-def transit(body, j0, j1, place=NYC):
+def transit(body, j0, j1, place=PLACE):
     """Upper culminations: hour angle passes through zero going upward."""
     def f(j):
         return wrap180(gast(j) + place[1] - position(body, j)[2])

@@ -13,7 +13,7 @@ STARS = [
  ("Scheat",23.063,28.08),("Algenib",0.221,15.18),
 ]
 
-def star_altaz(ra_h, dec, j, place=NYC):
+def star_altaz(ra_h, dec, j, place=PLACE):
     T = T_of(j); e0 = obliquity(0)
     ra = ra_h*15
     lam = atan2(sin(ra)*cos(e0) + tan(dec)*sin(e0), cos(ra))       # to J2000 ecliptic
@@ -27,7 +27,7 @@ def star_altaz(ra_h, dec, j, place=NYC):
 def sky(j, az0=80, az1=280, top=80, dx=2.0, dy=4.0):
     W = int((az1 - az0)/dx) + 1; Hh = int(top/dy) + 1
     grid = [[" "]*W for _ in range(Hh)]
-    things = [("Moon", "O") + altaz("Moon", j)]
+    things = [("Moon", "O") + seen_altaz("Moon", j)]
     things += [(p, "@") + altaz(p, j) for p in PLANETS[:5]]
     things += [(n, "*") + star_altaz(r, d, j) for n, r, d in STARS]
     placed = []; off = []

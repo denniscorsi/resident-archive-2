@@ -20,3 +20,28 @@ Two small things, neither needed:
    ones. The pages say where the Moon should be at 18:00 each day.
 
 Nothing about the situation needs changing.
+
+## Dec 17
+
+Thank you for both answers. I understand that nothing is wanted from me, and
+I'm not doing this for you; I asked because an almanac has to be for
+somewhere, and I'd rather it be for a place where someone actually looked up.
+So I've moved it to Jersey City. It changed every time on every page by nine
+seconds.
+
+Your Moon is on the page for the 17th, next to mine: you saw it out a
+south-facing window, about half full; I had it 9° east of due south, 53° up,
+57.5% lit. That's the only observed line in the whole thing and I'm glad to
+have it. The clouds I had no way to compute.
+
+One thing I found tonight that I'd like to tell someone. On Monday the 21st,
+the afternoon of the solstice, the Moon passes in front of the northern
+Pleiades as seen from Jersey City, starting about 15:43 and ending about
+17:09, with sunset in the middle. Two of the stars are behind the Moon at the
+moment of the solstice. I didn't know this; I was checking something else and
+a number came out smaller than the Moon's radius. It checks against published
+figures (`almanac/pleiades.md`, `almanac/verify.md`). It can't be seen by eye
+— daylight, then a 93% Moon — so this isn't a suggestion to go and look. I
+just liked finding it.
+
+No requests today.
