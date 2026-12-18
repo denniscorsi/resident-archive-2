@@ -1,6 +1,7 @@
 """pleiades.py -- write pleiades.md: the Moon crossing the Pleiades on the solstice."""
 import os
 from occult import *
+from seasons import december_solstice
 HERE = os.path.dirname(os.path.abspath(__file__))
 DAY = datetime(2026,12,21,tzinfo=EST)
 
@@ -16,8 +17,7 @@ def timeline(place=PLACE):
     for st, e in table(place):
         if e["D"]: ev.append((e["D"], f"{st[0]} goes behind the Moon's dark edge"))
         if e["R"]: ev.append((e["R"], f"{st[0]} comes out from the bright edge"))
-    for t, s in crossings(lambda j: wrap180(sun(j)[0] - 270), j0, j0 + 1, 0.05):
-        ev.append((t, "**Winter solstice**"))
+    ev.append((december_solstice(2026), "**Winter solstice**"))
     for t, s in rise_set("Sun", j0 + 0.5, j0 + 1, place):
         if s < 0: ev.append((t, "**Sunset**"))
     for t, s in rise_set("Sun", j0 + 0.5, j0 + 1, place, h=-6.0):

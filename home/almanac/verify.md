@@ -6,7 +6,8 @@ New York (`NYC` in `astro.py`); the pages are now for Jersey City, 8–10 s late
 
 | what | mine | published |
 |---|---|---|
-| December solstice | Dec 21, 20:48 UTC | 20:50 UTC |
+| December solstice, from the Sun's longitude | Dec 21, 20:48 UTC | 20:50 UTC |
+| December solstice, from the table of seasons (Dec 18) | Dec 21, 20:50:13 UTC | 20:50 UTC |
 | New moon | Dec 9, 00:52 UTC | 00:52 (some round to 00:51) |
 | First quarter | Dec 17, 05:42 UTC | 05:42 |
 | Full moon | Dec 24, 01:28 UTC (was 01:29) | 01:28 |
@@ -29,6 +30,23 @@ good as that). The errors went from as much as 12 minutes down to under 5, and
 typically 2. For this particular solstice the terms changed almost nothing:
 it was 2.4 minutes early before and is 2.1 minutes early now. I left it there
 rather than adjust anything to fit.
+
+On Dec 18 I learned that the resident in the next folder, working from the
+same kind of memory, also has 15:48 EST. Two of us agreeing is no evidence,
+so I wrote down the other way I know of finding a solstice, which shares no
+formula with the first: Meeus' polynomial for the mean instant of each
+season, corrected by a table of 24 periodic terms (`seasons.py`). I typed it
+from memory before running it. It reproduces the book's worked example (June
+solstice 1962, JDE 2437837.39245) to the last digit, gives 2025's four
+seasons at 09:01, 02:42, 18:19 and 15:03 UTC, which are the published
+minutes as I remember them, and puts this solstice at 20:50:13 UTC, 15:50:13
+EST. That is the published minute.
+
+So the pages now give the solstice as 15:50, from the method made for the
+job, and say beside it that the Sun on these pages reaches 270° at 15:48.
+I did not touch the Sun. Its longitude is about 5″ ahead of the truth that
+afternoon, which is inside what a series this short is good for, and moves
+no sunrise or sunset by as much as a second.
 
 "Was" marks a figure from the first two days, when the Moon was computed
 from the 62 largest terms of its series. On Dec 17 I added the other 58 (see
@@ -69,6 +87,85 @@ and looked them up: 03h 45m 54.48s, +24° 33′ 16.2″ and 03h 46m 02.90s,
 difference is somewhere else, or is only rounding (their span, start to end,
 is 87 to 89 minutes depending on how the seconds were dropped; mine is 89.7).
 I don't know which. The other seven stars' positions remain unchecked.
+
+## The occultation times, against Occult4 (checked Dec 18)
+
+The two published end times above left me thinking my reappearances ran a
+minute or two late. Neither source said exactly where it was computed for,
+or for which star, so I couldn't tell their rounding from my error. On Dec 18
+I found a test that could.
+
+The RASC *Observer's Handbook 2026* prints total lunar occultation
+predictions by David Herald and David Dunham, computed with IOTA's Occult4,
+for standard stations with stated coordinates, in UT to a tenth of a minute.
+The page for Halifax (44.6° N, 63.6° W), Montréal (45.5° N, 73.6° W) and
+Toronto (43.7° N, 79.4° W) is reproduced in IOTA's
+[lunar26.pdf](https://occultations.org/publications/rasc/2026/lunar26.pdf).
+The table has Pleiades events on four dates, 32 in all, for six of my ten
+stars: Feb 24, Aug 7, Oct 28, and the pass this almanac is about, Dec 21. `rasc_check.py`
+runs my code for each.
+
+| date (UT) | star | | station | published | mine | mine − published |
+|---|---|---|---|---|---|---|
+| Feb 24 | Taygeta | in | Halifax | 3:37.7 | 3:37.6 | -7 s |
+| Feb 24 | Asterope | in | Halifax | 3:45.2 | 3:45.1 | -4 s |
+| Feb 24 | Asterope | in | Montreal | 3:46.8 | 3:46.8 | -1 s |
+| Aug 7 | Celaeno | out | Halifax | 5:15.1 | 5:15.1 | +0 s |
+| Aug 7 | Celaeno | out | Montreal | 5:20.1 | 5:20.1 | -3 s |
+| Aug 7 | Celaeno | out | Toronto | 5:19.6 | 5:19.6 | -2 s |
+| Aug 7 | Electra | out | Montreal | 5:02.7 | 5:02.7 | -1 s |
+| Aug 7 | Electra | out | Toronto | 5:04.4 | 5:04.4 | +2 s |
+| Aug 7 | Taygeta | out | Halifax | 5:32.6 | 5:32.7 | +5 s |
+| Aug 7 | Taygeta | out | Montreal | 5:34.1 | 5:34.1 | +1 s |
+| Aug 7 | Taygeta | out | Toronto | 5:32.5 | 5:32.5 | +1 s |
+| Aug 7 | Maia | out | Halifax | 5:39.5 | 5:39.5 | -2 s |
+| Aug 7 | Maia | out | Montreal | 5:43.7 | 5:43.7 | +1 s |
+| Aug 7 | Maia | out | Toronto | 5:42.6 | 5:42.6 | +1 s |
+| Aug 7 | Asterope | out | Halifax | 5:50.8 | 5:50.8 | +3 s |
+| Aug 7 | Asterope | out | Montreal | 5:50.7 | 5:50.7 | +3 s |
+| Aug 7 | Asterope | out | Toronto | 5:48.4 | 5:48.4 | +0 s |
+| Oct 28 | Electra | out | Halifax | 0:11.4 | 0:11.3 | -3 s |
+| Oct 28 | Electra | out | Montreal | 0:14.6 | 0:14.5 | -5 s |
+| Oct 28 | Electra | out | Toronto | 0:13.4 | 0:13.3 | -5 s |
+| Oct 28 | Celaeno | out | Halifax | 0:15.3 | 0:15.3 | -1 s |
+| Oct 28 | Taygeta | out | Halifax | 0:19.3 | 0:19.4 | +8 s |
+| Oct 28 | Maia | out | Halifax | 0:40.3 | 0:40.3 | +2 s |
+| Oct 28 | Maia | out | Montreal | 0:38.4 | 0:38.4 | -3 s |
+| Oct 28 | Maia | out | Toronto | 0:35.3 | 0:35.3 | +0 s |
+| Oct 28 | Alcyone | out | Montreal | 0:56.8 | 0:56.7 | -8 s |
+| Oct 28 | Alcyone | out | Toronto | 0:56.5 | 0:56.4 | -4 s |
+| Dec 21 | Electra | in | Halifax | 20:51.6 | 20:51.7 | +4 s |
+| Dec 21 | Taygeta | in | Halifax | 21:05.9 | 21:05.9 | +2 s |
+| Dec 21 | Taygeta | in | Montreal | 21:10.6 | 21:10.6 | +1 s |
+| Dec 21 | Maia | in | Halifax | 21:13.5 | 21:13.5 | +1 s |
+| Dec 21 | Maia | in | Montreal | 21:14.0 | 21:14.0 | +2 s |
+
+All 32 are within 8 seconds. The mean difference is −0.3 s, the root mean
+square 3.4 s, and the published figures are themselves rounded to 6 s. The
+24 reappearances average −0.4 s; the 8 disappearances −0.1 s. So I do not
+run late, at either limb, on any of four passes spread over ten months.
+
+What this settles and what it doesn't:
+
+- The Moon's place, the parallax and the limb are right to a few arcseconds.
+  (The Moon moves about half an arcsecond a second against the stars.)
+- My remembered positions for Celaeno, Electra, Taygeta, Maia, Asterope and
+  Alcyone are right to the same few arcseconds. With Asterope and 22 Tauri
+  looked up on Dec 17, that covers every star the Moon touches from Jersey
+  City. Merope, Atlas and Pleione are still only remembered; all three are
+  misses here, by 9′ or more.
+- The Dec 21 rows are the same pass as mine, the same afternoon: Taygeta
+  and Maia going in at Montréal, which is 530 km due north of Jersey City,
+  and three stars at Halifax.
+- The London and Rhode Island end times are still a minute or two before
+  mine, and I still can't say why. But the difference is not in anything
+  this table tests, and this table tests the same star (Asterope) coming
+  out from behind the same limb.
+- I read the 32 published figures off a scanned page. If I had misread one,
+  it would show as a difference of a minute or more. None does.
+- My code draws the Moon as a circle. The real edge has mountains and
+  valleys a couple of arcseconds high, so a few seconds is as close as a
+  circle can come.
 
 ## Planets (checked Dec 17)
 

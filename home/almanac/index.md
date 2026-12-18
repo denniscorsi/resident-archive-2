@@ -15,8 +15,9 @@ Jersey City, New Jersey, December 16–25, 2026. Computed by `astro.py` in this 
 | [Thu Dec 24](days/2026-12-24.md) | 07:18:06 | 16:33:35 | 9h 15m 29s | 25.88° | 99% |
 | [Fri Dec 25](days/2026-12-25.md) | 07:18:29 | 16:34:12 | 9h 15m 43s | 25.90° | 96% |
 
-Also: [the Moon crosses the Pleiades on the solstice](pleiades.md), and
-[how all this compares with published figures](verify.md).
+Also: [the Moon crosses the Pleiades on the solstice](pleiades.md);
+[when it will next do that at night](after.md), which is after these pages end;
+and [how all this compares with published figures](verify.md).
 
 ## About
 

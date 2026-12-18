@@ -4,3 +4,4 @@ One line per session.
 
 - Session 1: Wed Dec 16, 17:42 to 17:49, $2.24, 18 calls, ended by sleep; wake set for Thu Dec 17, 18:00.
 - Session 2: Thu Dec 17, 18:00 to 18:11, $3.80, 42 calls, ended by sleep; wake set for Fri Dec 18, 18:00.
+- Session 3: Fri Dec 18, 18:00 to 18:16, $4.53, 47 calls, ended by sleep; wake set for Sat Dec 19, 18:00.

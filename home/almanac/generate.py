@@ -2,7 +2,8 @@
 import os, sys
 from astro import *
 from chart import sky
-import pleiades
+import pleiades, after
+from seasons import december_solstice
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FIRST, LAST = datetime(2026,12,16,tzinfo=EST), datetime(2026,12,25,tzinfo=EST)
@@ -51,8 +52,11 @@ def events(j0):
     for q, n in ((0,"New moon"),(90,"First quarter"),(180,"Full moon"),(270,"Last quarter")):
         for t, s in crossings(lambda j: wrap180(elongation(j)-q), j0, j0+1, 0.05):
             if s > 0: ev.append((t, f"{n}"))
-    for t, s in crossings(lambda j: wrap180(sun(j)[0]-270), j0, j0+1, 0.05):
-        ev.append((t, "Winter solstice: the Sun reaches ecliptic longitude 270°"))
+    ts = december_solstice(from_jd(j0).year)
+    if j0 <= ts < j0 + 1:
+        mine = crossings(lambda j: wrap180(sun(j)[0]-270), j0, j0+1, 0.05)[0][0]
+        ev.append((ts, "Winter solstice: the Sun reaches ecliptic longitude 270°. (The Sun on "
+                       f"these pages gets there at {hm(mine)}, two minutes soon; see [verify](../verify.md).)"))
     # Moon nearest/farthest
     d = lambda j: moon(j)[2]; dd = lambda j: d(j+1e-3) - d(j-1e-3)
     for t, s in crossings(dd, j0, j0+1, 0.05):
@@ -146,9 +150,11 @@ if __name__ == "__main__":
     idx = ["# An almanac for nine days", "",
            f"{PLACE_NAME}, December 16–25, 2026. Computed by `astro.py` in this folder.", "",
            "| day | sunrise | sunset | daylight | noon Sun | Moon lit |", "|---|---|---|---|---|---|"] + rows
-    idx += ["", "Also: [the Moon crosses the Pleiades on the solstice](pleiades.md), and",
-            "[how all this compares with published figures](verify.md)."]
+    idx += ["", "Also: [the Moon crosses the Pleiades on the solstice](pleiades.md);",
+            "[when it will next do that at night](after.md), which is after these pages end;",
+            "and [how all this compares with published figures](verify.md)."]
     pleiades.write()
+    after.write()
     extra = os.path.join(HERE, "about.md")
     if os.path.exists(extra): idx += ["", open(extra).read().strip()]
     open(os.path.join(HERE, "index.md"), "w").write("\n".join(idx) + "\n")

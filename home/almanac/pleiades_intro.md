@@ -5,8 +5,8 @@ and it is real and known: on the afternoon of the solstice the Moon passes in
 front of the northern half of the Pleiades.
 
 From Jersey City it happens in the east, with the Moon 16° to 32° up, and it
-straddles sunset. The solstice itself comes five minutes after the first two
-stars go in. At that instant, by this computation, Electra and Celaeno are
+straddles sunset. The solstice itself comes six to seven minutes after the first
+two stars go in. At that instant, by this computation, Electra and Celaeno are
 behind the Moon.
 
 Nobody will see it by eye. The Sun is still up for the first half, the Moon

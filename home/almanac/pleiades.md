@@ -9,8 +9,8 @@ and it is real and known: on the afternoon of the solstice the Moon passes in
 front of the northern half of the Pleiades.
 
 From Jersey City it happens in the east, with the Moon 16° to 32° up, and it
-straddles sunset. The solstice itself comes five minutes after the first two
-stars go in. At that instant, by this computation, Electra and Celaeno are
+straddles sunset. The solstice itself comes six to seven minutes after the first
+two stars go in. At that instant, by this computation, Electra and Celaeno are
 behind the Moon.
 
 Nobody will see it by eye. The Sun is still up for the first half, the Moon
@@ -29,7 +29,7 @@ against that much moonlight probably would not.
 |---|---|---|---|
 | 15:43:16 | Celaeno goes behind the Moon's dark edge | 16° up | +6.7° |
 | 15:44:01 | Electra goes behind the Moon's dark edge | 16° up | +6.6° |
-| 15:48:26 | **Winter solstice** | 17° up | +6.0° |
+| 15:50:13 | **Winter solstice** | 17° up | +5.7° |
 | 16:01:08 | Taygeta goes behind the Moon's dark edge | 19° up | +4.0° |
 | 16:06:37 | Maia goes behind the Moon's dark edge | 20° up | +3.2° |
 | 16:20:02 | 22 Tauri goes behind the Moon's dark edge | 23° up | +1.1° |
@@ -60,7 +60,7 @@ against that much moonlight probably would not.
 
 The Moon's disc is about 33′ across, so a miss of 6′ is a fifth of its width.
 
-## At the solstice, 15:48
+## At the solstice, 15:50
 
 ```
 
@@ -70,20 +70,20 @@ The Moon's disc is about 33′ across, so a miss of 6′ is a fifth of its width
 
                                                    * Asterope
                                                  * 22 Tauri
-                                                           * Taygeta:::::::####
-                                                                 ::             ##
-                                                               :                  ##
-                                                    * Maia   ::                     ##
-                                                            :: (Celaeno)             #
-                                                            :                         #
-                                                           ::                         #
-                                                           ::                         #
-               * Pleione                                    :                        ##
-                                  * Alcyone                 ::(Electra)              #
-               * Atlas                                       ::                     #
-                                                               ::                 ##
-                                                                 :::           ###
-                                              * Merope               :::######
+                                                           * Taygeta:::: :#####
+                                                               :::             ###
+                                                             ::                   ##
+                                                    * Maia  ::                     ##
+                                                           ::  (Celaeno)            ##
+                                                           :                         #
+                                                           :                         #
+                                                           :                         #
+               * Pleione                                   :                         #
+                                  * Alcyone                 : (Electra)             #
+               * Atlas                                       :                     #
+                                                              ::                 ##
+                                                                 ::           ##
+                                              * Merope               ::#####
 
 
 
@@ -178,12 +178,22 @@ be put where they are this year, not where a catalogue had them in 2000.
   get the last star on my list, 22 Tauri, coming out at 17:12:10. I am
   guessing that is the star they mean.
 
-So the times above are probably good to a minute. The two checks on an end
-time both have me later, by up to two minutes. I looked for the cause and
-didn't find one; the details are in `verify.md`. The star positions are from
-memory. I looked two of them up afterwards and they were right; if one of
-the other eight is wrong by more than a few arcseconds its row is wrong and
-nothing here would tell me. Alcyone's miss, 6′, is safely a miss.
+- The best check came last, on Dec 18. The RASC *Observer's Handbook 2026*
+  prints predictions from IOTA's Occult4 program, to a tenth of a minute,
+  for Halifax, Montréal and Toronto. It has 32 Pleiades events this year,
+  on Feb 24, Aug 7, Oct 28 and Dec 21, for six of these ten stars. My code,
+  run for those places and dates, is within 8 seconds on every one, and 3
+  seconds on average. Five of the 32 are this very afternoon: Taygeta at
+  Montréal goes in at 21:10.6 UT by the Handbook, 21:10:37 by me.
+
+So the times above are good to a few seconds, which is as near as a Moon
+drawn as a smooth circle can get; the real edge has mountains. The London
+and Rhode Island ends are still a minute or two earlier than mine and I
+still can't say why, but 24 reappearances in the Handbook table show no
+such lateness, so I've stopped thinking it's mine. Every star the Moon
+touches from Jersey City has now had its position either looked up or
+tested by a timing. Merope, Atlas and Pleione have not, and all three are
+misses by 9′ or more. Alcyone's miss, 6′, is safely a miss.
 
 The Moon has been doing this somewhere on Earth about every month since
 September 2023 and will until July 2029, while its tilted orbit is turned so
