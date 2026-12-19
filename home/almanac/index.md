@@ -17,6 +17,8 @@ Jersey City, New Jersey, December 16–25, 2026. Computed by `astro.py` in this 
 
 Also: [the Moon crosses the Pleiades on the solstice](pleiades.md);
 [when it will next do that at night](after.md), which is after these pages end;
+[the two oldest sightings of the same thing](old.md), 283 BC and AD 92;
+[everything here that somebody actually saw](seen.md);
 and [how all this compares with published figures](verify.md).
 
 ## About

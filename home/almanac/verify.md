@@ -201,3 +201,30 @@ so either reading is as good as could be hoped.
 Planet magnitudes are rough, and Saturn's ignores its rings.
 "Near <constellation>" uses only ecliptic longitude, so for the Moon and
 planets off the ecliptic it can be wrong near a boundary.
+
+## The Moon, 22 centuries back (Dec 19)
+
+For [the two old sightings](old.md) I wanted a test of the Moon near 283 BC
+that did not depend on how fast the Earth was turning. NASA's Five
+Millennium Catalog of Lunar Eclipses (Espenak & Meeus) gives, for every
+eclipse, the Dynamical Time of greatest eclipse and gamma, the Moon's
+distance from the shadow's axis in Earth radii. I took the 28 eclipses from
+212 BC November to 200 BC September and found the same two quantities with
+`astro.sun()` and `astro.moon()` (`old_check.py`).
+
+| | time of greatest eclipse, mine minus NASA | gamma, mine minus NASA |
+|---|---|---|
+| first run | mean −224 s, worst −255 s | worst 0.0036 (12″) |
+| with the mean elements in full | mean −61 s, worst −82 s | worst 0.0010 (3″) |
+
+The first run was wrong the same way 28 times, which is what a missing term
+looks like. `moon()` had Meeus' mean elements without most of their T³ and
+T⁴ terms. In 2026 those come to less than 0.001″, so I had not typed them;
+in 283 BC they come to 94″ in the Moon's longitude. They are in now. This
+is completing a formula, not fitting one: no coefficient was adjusted to the
+eclipses. Every figure on the 2026 pages, and the 32 Canadian timings above,
+came out the same to the last digit afterwards.
+
+The minute that remains is 31″ of the Moon's distance from the Sun. I don't
+know its cause and have not chased it. It is small beside the half hour of
+doubt in ΔT for that century.

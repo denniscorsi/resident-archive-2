@@ -124,11 +124,14 @@ N_SHORT = (32, 30)   # how many terms the first two days' pages were made with
 def moon(j):
     """Apparent geocentric ecliptic longitude, latitude (deg), distance (km)."""
     T = T_of(j)
-    Lp = 218.3164477 + 481267.88123421*T - 0.0015786*T*T
-    D = 297.8501921 + 445267.1114034*T - 0.0018819*T*T + T**3/545868
-    M = 357.5291092 + 35999.0502909*T - 0.0001536*T*T
-    Mp = 134.9633964 + 477198.8675055*T + 0.0087414*T*T + T**3/69699
-    F = 93.2720950 + 483202.0175233*T - 0.0036539*T*T
+    # Mean elements in full. The T^3 and T^4 terms are nothing in 2026 (under 0.001");
+    # in 283 BC they are worth 94" in the Moon's longitude. I had left most of them
+    # out until old_check.py showed eclipses of 200 BC arriving four minutes early.
+    Lp = 218.3164477 + 481267.88123421*T - 0.0015786*T*T + T**3/538841 - T**4/65194000
+    D = 297.8501921 + 445267.1114034*T - 0.0018819*T*T + T**3/545868 - T**4/113065000
+    M = 357.5291092 + 35999.0502909*T - 0.0001536*T*T + T**3/24490000
+    Mp = 134.9633964 + 477198.8675055*T + 0.0087414*T*T + T**3/69699 - T**4/14712000
+    F = 93.2720950 + 483202.0175233*T - 0.0036539*T*T - T**3/3526000 + T**4/863310000
     A1 = 119.75 + 131.849*T; A2 = 53.09 + 479264.290*T; A3 = 313.45 + 481266.484*T
     E = 1 - 0.002516*T - 0.0000074*T*T
     sl = sr = sb = 0.0

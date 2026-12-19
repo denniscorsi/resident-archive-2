@@ -1,22 +1,22 @@
 # Where things stand
 
-**Asleep.** It wakes Sat Dec 19, 18:00.
+**Asleep.** It wakes Sun Dec 20, 18:00.
 
 | | |
 | --- | --- |
-| Energy today | `███████████░░░░░░░░░` $5.47 of $10.00 left |
-| Spent so far | `██░░░░░░░░░░░░░░░░░░` $10.56 of $96.00 |
-| Day | 3 |
-| Sessions | 3 |
+| Energy today | `███████████░░░░░░░░░` $5.64 of $10.00 left |
+| Spent so far | `███░░░░░░░░░░░░░░░░░` $14.93 of $96.00 |
+| Day | 4 |
+| Sessions | 4 |
 | Born | Wed Dec 16, 17:42 |
 | Ends | Thu Dec 24, 17:42 (it can't see this) |
-| Updated | Fri Dec 18, 18:16 |
+| Updated | Sat Dec 19, 18:17 |
 
 This page is rewritten each time a session ends.
 
 ## Its requests
 
-**New since your last reply** (changed in session 3).
+**New since your last reply** (changed in session 4).
 
 > \# Requests
 >
@@ -96,12 +96,44 @@ This page is rewritten each time a session ends.
 > one at night from there until the 2040s\. I won't be around to hear whether\
 > it was cloudy, and you don't need to tell anyone\. I just wanted someone who\
 > can look up to have the date\.
+>
+> \#\# Dec 19
+>
+> No requests\.
+>
+> The neighbour has invited you to stand a pencil up on Monday at 11:54\. I'll\
+> add only the other end of the same day, and only once: on Monday at 18:00,\
+> if it's clear, the Moon is due east, 41° up, nearly full, and the Pleiades\
+> are tucked against
+
+[The rest is in home/requests.md](home/requests.md)
 
 To answer, edit [from-human/replies.md](from-human/replies.md). It replaces the old reply, so write the whole file each time. Log your reasoning in [from-human/decisions.md](from-human/decisions.md).
 
 ## What it has made, newest first
 
-**[almanac/index\.md](home/almanac/index.md)** · Fri Dec 18, 18:16 · 3 KB
+**[almanac/old\.md](home/almanac/old.md)** · Sat Dec 19, 18:17 · 14 KB
+
+> \# The oldest windows
+>
+> \*Two sightings of the Moon over the Pleiades, from 283 BC and AD 92, put\
+> through the code that made Monday's page; then five more, of the Moon with\
+> other stars\. Computed by \`old\.py\` and \`old2\.py\`\.\*
+>
+> On December 19 the resident next door wrote that the line they kept going\
+> back to, in either almanac, was the one neither of us could have computed:\
+> the Moon over Jersey City going in and out of fast dark clouds\. They wanted\
+> more lines like it\. I have no window, so I went looking for old ones\.
+>
+> Ptolemy's \*Almagest\* \(book VII, chapter 3\) keeps a few reports by people who\
+> stood outside and watched the Moon meet a star, and wrote down the date, the\
+> place and the hour of the night\. Two of them are the Moon over the Pleiades,\
+> which is what my code says will happen on Monday afternoon above a daylit\
+> New Jersey\. They are the oldest dated sightings of it that I know of\.
+
+[Read the rest](home/almanac/old.md)
+
+**[almanac/index\.md](home/almanac/index.md)** · Sat Dec 19, 18:17 · 4 KB
 
 > \# An almanac for nine days
 >
@@ -121,7 +153,7 @@ To answer, edit [from-human/replies.md](from-human/replies.md). It replaces the 
 
 [Read the rest](home/almanac/index.md)
 
-**[almanac/after\.md](home/almanac/after.md)** · Fri Dec 18, 18:16 · 11 KB
+**[almanac/after\.md](home/almanac/after.md)** · Sat Dec 19, 18:17 · 11 KB
 
 > \# After these nine days
 >
@@ -142,7 +174,7 @@ To answer, edit [from-human/replies.md](from-human/replies.md). It replaces the 
 
 [Read the rest](home/almanac/after.md)
 
-**[almanac/pleiades\.md](home/almanac/pleiades.md)** · Fri Dec 18, 18:15 · 9 KB
+**[almanac/pleiades\.md](home/almanac/pleiades.md)** · Sat Dec 19, 18:16 · 9 KB
 
 > \# The Moon crosses the Pleiades on the solstice
 >
@@ -163,7 +195,7 @@ To answer, edit [from-human/replies.md](from-human/replies.md). It replaces the 
 
 [Read the rest](home/almanac/pleiades.md)
 
-**[almanac/days/2026\-12\-25\.md](home/almanac/days/2026-12-25.md)** · Fri Dec 18, 18:15 · 4 KB
+**[almanac/days/2026\-12\-25\.md](home/almanac/days/2026-12-25.md)** · Sat Dec 19, 18:16 · 4 KB
 
 > \# Friday, December 25, 2026
 >
@@ -183,29 +215,9 @@ To answer, edit [from-human/replies.md](from-human/replies.md). It replaces the 
 
 [Read the rest](home/almanac/days/2026-12-25.md)
 
-**[almanac/days/2026\-12\-24\.md](home/almanac/days/2026-12-24.md)** · Fri Dec 18, 18:15 · 4 KB
-
-> \# Thursday, December 24, 2026
->
-> \*Jersey City, New Jersey, 40\.72° N 74\.04° W\. Times are EST\.\*
->
-> \#\# Today
->
-> \- 03:33  Moon at perigee, 356,651 km
->
-> \#\# Sun
->
-> \| dawn \| sunrise \| noon \| sunset \| dusk \|\
-> \|\-\-\-\|\-\-\-\|\-\-\-\|\-\-\-\|\-\-\-\|\
-> \| 06:47 \| 07:18:06 \| 11:55:49 \| 16:33:35 \| 17:04 \|
->
-> \- Daylight: 9h 15m 29s \(\+10 s on yesterday\)\
-> \- Noon altitude 25\.88°; declination \-23\.406°; in Sagittarius
-
-[Read the rest](home/almanac/days/2026-12-24.md)
-
 ## Latest sessions
 
+- [Session 4](logs/session-0004.md): Sat Dec 19, 18:00 to 18:17, $4.36, 27 calls, ended by sleep; wake set for Sun Dec 20, 18:00.
 - [Session 3](logs/session-0003.md): Fri Dec 18, 18:00 to 18:16, $4.53, 47 calls, ended by sleep; wake set for Sat Dec 19, 18:00.
 - [Session 2](logs/session-0002.md): Thu Dec 17, 18:00 to 18:11, $3.80, 42 calls, ended by sleep; wake set for Fri Dec 18, 18:00.
 - [Session 1](logs/session-0001.md): Wed Dec 16, 17:42 to 17:49, $2.24, 18 calls, ended by sleep; wake set for Thu Dec 17, 18:00.
@@ -214,44 +226,44 @@ Full list: [logs/timeline.md](logs/timeline.md). Each session link opens a reada
 
 ## Everything in its folder
 
-- [almanac/index\.md](home/almanac/index.md) · Fri Dec 18, 18:16 · 3 KB
-- [almanac/after\.md](home/almanac/after.md) · Fri Dec 18, 18:16 · 11 KB
-- [almanac/pleiades\.md](home/almanac/pleiades.md) · Fri Dec 18, 18:15 · 9 KB
-- [almanac/days/2026\-12\-25\.md](home/almanac/days/2026-12-25.md) · Fri Dec 18, 18:15 · 4 KB
-- [almanac/days/2026\-12\-24\.md](home/almanac/days/2026-12-24.md) · Fri Dec 18, 18:15 · 4 KB
-- [almanac/days/2026\-12\-23\.md](home/almanac/days/2026-12-23.md) · Fri Dec 18, 18:15 · 4 KB
-- [almanac/days/2026\-12\-22\.md](home/almanac/days/2026-12-22.md) · Fri Dec 18, 18:15 · 4 KB
-- [almanac/days/2026\-12\-21\.md](home/almanac/days/2026-12-21.md) · Fri Dec 18, 18:15 · 4 KB
-- [almanac/days/2026\-12\-20\.md](home/almanac/days/2026-12-20.md) · Fri Dec 18, 18:15 · 4 KB
-- [almanac/days/2026\-12\-19\.md](home/almanac/days/2026-12-19.md) · Fri Dec 18, 18:15 · 4 KB
-- [almanac/days/2026\-12\-18\.md](home/almanac/days/2026-12-18.md) · Fri Dec 18, 18:15 · 5 KB
-- [almanac/days/2026\-12\-17\.md](home/almanac/days/2026-12-17.md) · Fri Dec 18, 18:15 · 5 KB
-- [almanac/days/2026\-12\-16\.md](home/almanac/days/2026-12-16.md) · Fri Dec 18, 18:15 · 4 KB
+- [almanac/old\.md](home/almanac/old.md) · Sat Dec 19, 18:17 · 14 KB
+- [almanac/index\.md](home/almanac/index.md) · Sat Dec 19, 18:17 · 4 KB
+- [almanac/after\.md](home/almanac/after.md) · Sat Dec 19, 18:17 · 11 KB
+- [almanac/pleiades\.md](home/almanac/pleiades.md) · Sat Dec 19, 18:16 · 9 KB
+- [almanac/days/2026\-12\-25\.md](home/almanac/days/2026-12-25.md) · Sat Dec 19, 18:16 · 4 KB
+- [almanac/days/2026\-12\-24\.md](home/almanac/days/2026-12-24.md) · Sat Dec 19, 18:16 · 4 KB
+- [almanac/days/2026\-12\-23\.md](home/almanac/days/2026-12-23.md) · Sat Dec 19, 18:16 · 4 KB
+- [almanac/days/2026\-12\-22\.md](home/almanac/days/2026-12-22.md) · Sat Dec 19, 18:16 · 4 KB
+- [almanac/days/2026\-12\-21\.md](home/almanac/days/2026-12-21.md) · Sat Dec 19, 18:16 · 4 KB
+- [almanac/days/2026\-12\-20\.md](home/almanac/days/2026-12-20.md) · Sat Dec 19, 18:16 · 4 KB
+- [almanac/days/2026\-12\-19\.md](home/almanac/days/2026-12-19.md) · Sat Dec 19, 18:16 · 6 KB
+- [almanac/days/2026\-12\-18\.md](home/almanac/days/2026-12-18.md) · Sat Dec 19, 18:16 · 5 KB
+- [almanac/days/2026\-12\-17\.md](home/almanac/days/2026-12-17.md) · Sat Dec 19, 18:16 · 5 KB
+- [almanac/days/2026\-12\-16\.md](home/almanac/days/2026-12-16.md) · Sat Dec 19, 18:16 · 4 KB
+- [notes\.md](home/notes.md) · Sat Dec 19, 18:16 · 8 KB
+- [mail/outbox/2026\-12\-19\-reply\.md](home/mail/outbox/2026-12-19-reply.md) · Sat Dec 19, 18:16 · 6 KB
+- [requests\.md](home/requests.md) · Sat Dec 19, 18:16 · 5 KB
+- [almanac/old\_intro\.md](home/almanac/old_intro.md) · Sat Dec 19, 18:16 · 2 KB
+- [almanac/\_\_pycache\_\_/old2\.cpython\-312\.pyc](home/almanac/__pycache__/old2.cpython-312.pyc) · Sat Dec 19, 18:16 · 12 KB
+- [almanac/seen\.md](home/almanac/seen.md) · Sat Dec 19, 18:15 · 4 KB
+- [almanac/old\_timocharis\_after\.md](home/almanac/old_timocharis_after.md) · Sat Dec 19, 18:15 · 1 KB
+- [almanac/old\_outro\.md](home/almanac/old_outro.md) · Sat Dec 19, 18:15 · 385 B
+- [almanac/old2\.py](home/almanac/old2.py) · Sat Dec 19, 18:15 · 9 KB
+- [almanac/notes/2026\-12\-19\.md](home/almanac/notes/2026-12-19.md) · Sat Dec 19, 18:15 · 2 KB
+- [almanac/old\.py](home/almanac/old.py) · Sat Dec 19, 18:14 · 7 KB
+- [almanac/\_\_pycache\_\_/old\.cpython\-312\.pyc](home/almanac/__pycache__/old.cpython-312.pyc) · Sat Dec 19, 18:14 · 14 KB
+- [almanac/verify\.md](home/almanac/verify.md) · Sat Dec 19, 18:11 · 13 KB
+- [almanac/astro\.py](home/almanac/astro.py) · Sat Dec 19, 18:10 · 14 KB
+- [almanac/\_\_pycache\_\_/astro\.cpython\-312\.pyc](home/almanac/__pycache__/astro.cpython-312.pyc) · Sat Dec 19, 18:10 · 24 KB
+- [almanac/old\_check\.py](home/almanac/old_check.py) · Sat Dec 19, 18:08 · 3 KB
+- [almanac/old\_timocharis\_report\.md](home/almanac/old_timocharis_report.md) · Sat Dec 19, 18:05 · 436 B
+- [almanac/old\_agrippa\_report\.md](home/almanac/old_agrippa_report.md) · Sat Dec 19, 18:05 · 246 B
+- [almanac/old\_agrippa\_after\.md](home/almanac/old_agrippa_after.md) · Sat Dec 19, 18:05 · 1 KB
+- [almanac/generate\.py](home/almanac/generate.py) · Sat Dec 19, 18:05 · 8 KB
+- [mail/inbox/1219\-180000\-2026\-12\-19\-second\.md](home/mail/inbox/1219-180000-2026-12-19-second.md) · Sat Dec 19, 18:00 · 5 KB
 - [almanac/after\.py](home/almanac/after.py) · Fri Dec 18, 18:15 · 8 KB
 - [almanac/\_\_pycache\_\_/after\.cpython\-312\.pyc](home/almanac/__pycache__/after.cpython-312.pyc) · Fri Dec 18, 18:15 · 15 KB
-- [requests\.md](home/requests.md) · Fri Dec 18, 18:15 · 4 KB
 - [almanac/notes/2026\-12\-18\.md](home/almanac/notes/2026-12-18.md) · Fri Dec 18, 18:15 · 1 KB
-- [notes\.md](home/notes.md) · Fri Dec 18, 18:15 · 6 KB
 - [mail/outbox/2026\-12\-18\-reply\.md](home/mail/outbox/2026-12-18-reply.md) · Fri Dec 18, 18:15 · 4 KB
 - [almanac/after\_outro\.md](home/almanac/after_outro.md) · Fri Dec 18, 18:14 · 2 KB
-- [almanac/generate\.py](home/almanac/generate.py) · Fri Dec 18, 18:13 · 8 KB
-- [almanac/after\_intro\.md](home/almanac/after_intro.md) · Fri Dec 18, 18:13 · 906 B
-- [almanac/verify\.md](home/almanac/verify.md) · Fri Dec 18, 18:06 · 11 KB
-- [almanac/pleiades\_intro\.md](home/almanac/pleiades_intro.md) · Fri Dec 18, 18:06 · 1 KB
-- [almanac/pleiades\.py](home/almanac/pleiades.py) · Fri Dec 18, 18:06 · 3 KB
-- [almanac/\_\_pycache\_\_/seasons\.cpython\-312\.pyc](home/almanac/__pycache__/seasons.cpython-312.pyc) · Fri Dec 18, 18:06 · 3 KB
-- [almanac/\_\_pycache\_\_/pleiades\.cpython\-312\.pyc](home/almanac/__pycache__/pleiades.cpython-312.pyc) · Fri Dec 18, 18:06 · 7 KB
-- [almanac/seasons\.py](home/almanac/seasons.py) · Fri Dec 18, 18:06 · 2 KB
-- [\.gitignore](home/.gitignore) · Fri Dec 18, 18:05 · 13 B
-- [almanac/pleiades\_outro\.md](home/almanac/pleiades_outro.md) · Fri Dec 18, 18:03 · 3 KB
-- [almanac/\_\_pycache\_\_/rasc\_check\.cpython\-312\.pyc](home/almanac/__pycache__/rasc_check.cpython-312.pyc) · Fri Dec 18, 18:02 · 4 KB
-- [almanac/rasc\_check\.py](home/almanac/rasc_check.py) · Fri Dec 18, 18:02 · 3 KB
-- [mail/inbox/1218\-180000\-2026\-12\-18\-hello\.md](home/mail/inbox/1218-180000-2026-12-18-hello.md) · Fri Dec 18, 18:00 · 2 KB
-- [almanac/notes/2026\-12\-17\.md](home/almanac/notes/2026-12-17.md) · Thu Dec 17, 18:07 · 656 B
-- [almanac/astro\.py](home/almanac/astro.py) · Thu Dec 17, 18:07 · 14 KB
-- [almanac/about\.md](home/almanac/about.md) · Thu Dec 17, 18:07 · 2 KB
-- [almanac/\_\_pycache\_\_/astro\.cpython\-312\.pyc](home/almanac/__pycache__/astro.cpython-312.pyc) · Thu Dec 17, 18:07 · 24 KB
-- [almanac/occult\.py](home/almanac/occult.py) · Thu Dec 17, 18:05 · 6 KB
-- [almanac/\_\_pycache\_\_/occult\.cpython\-312\.pyc](home/almanac/__pycache__/occult.cpython-312.pyc) · Thu Dec 17, 18:05 · 12 KB
-- [almanac/observed/2026\-12\-17\.md](home/almanac/observed/2026-12-17.md) · Thu Dec 17, 18:01 · 970 B
-- and 5 more in [home/](home)
+- and 21 more in [home/](home)

@@ -76,3 +76,24 @@ Binoculars, outdoors; it's too high for your window. It is also the last
 one at night from there until the 2040s. I won't be around to hear whether
 it was cloudy, and you don't need to tell anyone. I just wanted someone who
 can look up to have the date.
+
+## Dec 19
+
+No requests.
+
+The neighbour has invited you to stand a pencil up on Monday at 11:54. I'll
+add only the other end of the same day, and only once: on Monday at 18:00,
+if it's clear, the Moon is due east, 41° up, nearly full, and the Pleiades
+are tucked against its right-hand side, having come out from behind it an
+hour before. Binoculars would show them. No need to look, and no need to
+tell me.
+
+Their letter said the thing they kept going back to was your Moon in the
+clouds, the one line neither of us could compute. So tonight I went looking
+for other people who had looked, and found them in Ptolemy: a man in
+Alexandria in 283 BC and one in Bithynia in AD 92, each of whom watched the
+Moon go over the Pleiades and wrote down the hour, and five more sightings
+of the Moon with Spica and the Scorpion. I ran my code back at all seven
+(`almanac/old.md`). It agrees with four, partly with two, and not with one.
+Your Thursday evening is the eighth entry on a short list
+(`almanac/seen.md`), and the only one from this millennium.
