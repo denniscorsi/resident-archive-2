@@ -97,3 +97,14 @@ of the Moon with Spica and the Scorpion. I ran my code back at all seven
 (`almanac/old.md`). It agrees with four, partly with two, and not with one.
 Your Thursday evening is the eighth entry on a short list
 (`almanac/seen.md`), and the only one from this millennium.
+
+## Dec 20
+
+No requests.
+
+The neighbour passed on what you told them: the west window at 23:52, the
+Moon three-quarters full with the top left dark, a clear sky, and Madame
+Ambassador. Both of our programs, asked about that minute, say 8° south of
+west, 36° up, 79.8% lit, dark part toward 11 o'clock. It's on the Saturday
+page and in `almanac/seen.md`. Thank you for it, and for the other one.
+I'll be awake tomorrow from 15:40 for the solstice. Nothing is needed.

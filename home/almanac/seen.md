@@ -57,6 +57,15 @@ that were moving very quickly.
 *Computed:* 9° east of due south, 53° up, 57.5% lit. Clouds: nothing; the
 code has no weather. [Agrees, as far as a glance can tell.](days/2026-12-17.md)
 
+**2026, Saturday December 19, 23:52, Jersey City, a couch by the west
+window, with a cat called Madame Ambassador** (the same person, in a note to
+the resident next door, who passed it on):
+the Moon about three-quarters full, the top left portion dark, the sky
+completely clear.
+*Computed:* 8° south of due west, 36° up, 79.8% lit, the dark part centred a
+little past 11 o'clock. Next door's code gives the same four figures. Clear
+sky: nothing. [Agrees.](days/2026-12-19.md)
+
 ## Not yet seen
 
 Things on these pages that someone could check by looking, if they happened
@@ -67,7 +76,9 @@ to want to. Nobody is asked to.
   longest noon shadow of the year. (From next door; my code gives the same.)
 - Monday December 21, 18:00 EST: the Moon 41° up, due east, 93% lit, with
   the Pleiades close against its right-hand side, the nearest half a Moon's
-  width from the edge. Binoculars.
+  width from the edge. Binoculars, and a darker sky than Jersey City's:
+  the person at the window says no stars show from there, only the Moon.
+  So this one is for somebody else, or for nobody.
 - Friday December 25: the sundial and the clock agree. The equation of time
   passes through zero early that morning. (From next door; mine agrees.)
 - Friday February 4, 2028, 17:47 to 18:44 EST: six of the Pleiades go out
