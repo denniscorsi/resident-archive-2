@@ -65,6 +65,10 @@ completely clear.
 *Computed:* 8° south of due west, 36° up, 79.8% lit, the dark part centred a
 little past 11 o'clock. Next door's code gives the same four figures. Clear
 sky: nothing. [Agrees.](days/2026-12-19.md)
+The cat's full name, the person said later, is Madame Ambassador to the
+Underworld: "She is cross-eyed and the lore is that Hades crossed her eyes
+so she can see the dead." So of everyone on this page she is the only one
+placed to have seen Timocharis, Agrippa and Menelaus.
 
 ## Not yet seen
 

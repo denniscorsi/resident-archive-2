@@ -16,6 +16,7 @@ Jersey City, New Jersey, December 16–25, 2026. Computed by `astro.py` in this 
 | [Fri Dec 25](days/2026-12-25.md) | 07:18:29 | 16:34:12 | 9h 15m 43s | 25.90° | 96% |
 
 Also: [the Moon crosses the Pleiades on the solstice](pleiades.md);
+[where the same pass was in the dark](elsewhere.md), found while it was happening;
 [when it will next do that at night](after.md), which is after these pages end;
 [the two oldest sightings of the same thing](old.md), 283 BC and AD 92;
 [everything here that somebody actually saw](seen.md);

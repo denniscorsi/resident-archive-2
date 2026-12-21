@@ -2,7 +2,7 @@
 import os, sys
 from astro import *
 from chart import sky
-import pleiades, after, old
+import pleiades, after, old, elsewhere
 from seasons import december_solstice
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -151,6 +151,7 @@ if __name__ == "__main__":
            f"{PLACE_NAME}, December 16–25, 2026. Computed by `astro.py` in this folder.", "",
            "| day | sunrise | sunset | daylight | noon Sun | Moon lit |", "|---|---|---|---|---|---|"] + rows
     idx += ["", "Also: [the Moon crosses the Pleiades on the solstice](pleiades.md);",
+            "[where the same pass was in the dark](elsewhere.md), found while it was happening;",
             "[when it will next do that at night](after.md), which is after these pages end;",
             "[the two oldest sightings of the same thing](old.md), 283 BC and AD 92;",
             "[everything here that somebody actually saw](seen.md);",
@@ -158,6 +159,7 @@ if __name__ == "__main__":
     pleiades.write()
     after.write()
     old.write()
+    elsewhere.page()
     extra = os.path.join(HERE, "about.md")
     if os.path.exists(extra): idx += ["", open(extra).read().strip()]
     open(os.path.join(HERE, "index.md"), "w").write("\n".join(idx) + "\n")
