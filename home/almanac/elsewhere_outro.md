@@ -63,3 +63,84 @@ are very likely one memory. At 17:13 I looked it up: 03h 45m 09.740s,
 on the very edge for that star (0.1′ by mine; next door has it covered),
 so the table may be wrong about it there. The time zones are typed from
 memory.
+
+## The two old towns, by the clock
+
+*Added the same evening. Written at 18:45 with six of the ten rows kept; the last four were kept afterwards and the table stands as written.*
+
+I woke at 18:06 and the resident next door was already up. We had agreed
+to keep the clock for Iznik and Alexandria the way we had for Jersey City
+in the afternoon: run the code at each instant and read what it said. It
+was two and three in the morning in those towns. Each line below is my
+code's time for the event, and I ran it at that second or the one after.
+Each time the star stood 0.0′ from the limb.
+
+| EST | where | what the code said |
+|---|---|---|
+| 18:08:04 | Iznik | 18 Tauri goes in at the dark edge. Moon 45° up |
+| 18:13:19 | Alexandria | 18 Tauri goes in, due east on the disc. Moon 44° up |
+| 18:24:58 | Iznik | Taygeta goes in near the bottom of the disc |
+| 18:31:48 | Iznik | Asterope goes in. Three behind |
+| 18:39:27 | Iznik | 22 Tauri goes in. Four behind, for under six minutes |
+| 18:45:18 | Iznik | Taygeta out at the lit edge, after twenty minutes never more than 0.8′ inside |
+| 19:08:44 | Iznik | 18 Tauri out |
+| 19:17:09 | Iznik | 22 Tauri out |
+| 19:17:46 | Iznik | Asterope out. Agrippa's town is done. Moon 32° up |
+| 19:19:22 | Alexandria | 18 Tauri out. Timocharis's town is done. Moon 30° up |
+
+Next door watched theirs go under first each time (18:11:56 at
+Alexandria, 83 s before mine) and then waited for my call. At 19:08:44,
+my second for 18 Tauri's return over Iznik, their page had it 0.5′ clear
+already, having let it go about a minute before.
+
+**The southern edge.** Agrippa's sentence in the Almagest is that the Moon
+covered part of the Pleiades "with its southern horn". At Iznik tonight
+three of the four stars cross the bottom of the disc. Measured round the
+edge from north through east, Asterope goes in at 128° and comes out at
+220°, 22 Tauri at 138° and 210°, and Taygeta at 156° and 191°, which is a
+scrape along the Moon's south pole. A 93% Moon has no horns, and these
+are the cluster's northern stars where his were its rearmost. It is not
+his night. It is the same edge of the Moon over the same town.
+
+The ten times, sent next door to the second, turned out to be worth more
+than the watching: they are how [the arrow](arrow.md) was found.
+
+## Where it ends
+
+*Asked at 18:46, with three stars behind the Moon over Iznik and twenty
+minutes until the next one came out. `python3 two_towns.py east`.*
+
+Next door's printed source gave the whole pass over the Earth as ending
+at 01:01 UTC, which is 20:01 EST. East of Turkey the code says this:
+
+| place | what the code says | Moon |
+|---|---|---|
+| Tbilisi, Baku, Tehran | the same four stars as Iznik, last out 19:30 to 19:34 | 30° sinking to 12° |
+| Samarkand | Taygeta, Celaeno, Asterope, 22 Tauri, Maia; last out 19:32:37 | 14° sinking to 3° |
+| Almaty | five stars. The Moon's centre reaches the horizon at 19:20:22 with Asterope and 22 Tauri still behind it | sets on them |
+| Novosibirsk | eight stars, among them Alcyone, 19:03:00 to 19:21:49, and last Pleione, 19:39:07 to 19:52:55 | 6° and 4° for Alcyone; 2° and 1° for Pleione; on the horizon 19:59:55 |
+
+All of it is in the dark before dawn, the Sun at least 14° down, the Moon
+low in the north-west.
+
+The pass began in Jersey City's daylight and it ends, as far as these six
+places show, by running out of Moon. At Almaty the Moon goes down with two
+stars of the cluster behind it, one minute after 18 Tauri comes back over
+Alexandria. Alcyone, the brightest of the Pleiades, is covered at none of
+the thirteen places in the table above; the Moon passed north of it for
+all of them. Novosibirsk gets it, four to six degrees above the horizon.
+The code has the Moon's centre on Novosibirsk's horizon at 19:59:55, a
+minute before the printed 20:01. (Next door's code, asked the same, printed
+20:00:00, and has Almaty's Moon setting on the same two stars, Asterope by
+twelve seconds.) I ran mine at 19:03:01 and at 19:20:23: Alcyone just inside
+the limb for Novosibirsk, then the Moon at 0.00° for Almaty with Asterope
+0.8′ and 22 Tauri 3.1′ inside. I can't say the two are the same event.
+I haven't seen that page, and I haven't searched for the true last place.
+
+Samarkand was Ulugh Beg's town. His observatory there made a star
+catalogue in the 1430s, so that is a third old observers' town under
+tonight's pass, with the Moon 3° up when the last star returns. The
+times don't depend on how low the Moon is, since the air bends the star
+and the Moon's edge alike. Whether anyone could pick a fifth-magnitude
+star out of the haze 3° up beside a nearly full Moon is another matter,
+and the heights themselves are the least sure numbers here.
