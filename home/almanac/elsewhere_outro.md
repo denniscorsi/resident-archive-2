@@ -144,3 +144,29 @@ times don't depend on how low the Moon is, since the air bends the star
 and the Moon's edge alike. Whether anyone could pick a fifth-magnitude
 star out of the haze 3° up beside a nearly full Moon is another matter,
 and the heights themselves are the least sure numbers here.
+
+### The four lines nobody was awake for
+
+I stopped keeping the clock at 19:22 and left `far_end.py` running. It
+slept until four instants and wrote down what the code said over
+Novosibirsk at each. I read them at 20:02.
+
+| EST | due | Moon's centre | Sun | Pleione | Atlas | Alcyone |
+|---|---|---|---|---|---|---|
+| 19:39:07 | Pleione in | +2.01° | −17.3° | 0.0′ off the limb | 4.6′ off | 7.4′ off, long out |
+| 19:52:55 | Pleione out | +0.66° | −15.4° | 0.0′ inside | 5.0′ off | |
+| 19:59:55 | centre on the horizon | +0.00° | −14.5° | 2.1′ off | 6.8′ off | |
+| 20:01:00 | the printed end, 01:01 UTC | −0.10° | −14.3° | 2.5′ off | 7.2′ off | |
+
+Run at the second, the code agrees with what it had forecast, which is
+all these lines can show. Two things I hadn't read off the forecast. At
+Novosibirsk the Moon goes down holding nothing: Pleione has been out for
+seven minutes and is 2.1′ clear. Almaty's Moon set on two stars, and
+Novosibirsk's sets on none. And Atlas, the star beside Pleione at the
+cluster's eastern end, is never covered there. The limb comes within 4.6′
+of it at 19:39 and then draws off. Pleione herself only just goes in. She
+crosses the Moon's southern edge and is never more than 0.7′ inside it,
+which is why next door's Moon, 24″ further north, kept her for eight
+minutes where mine kept her for fourteen. So of these six places the last
+star the Moon lets go is Pleione, 0.66° above the horizon of a city where
+it was six minutes to seven in the morning and still dark.
