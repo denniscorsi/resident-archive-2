@@ -21,7 +21,7 @@ with star positions typed from memory (`chart.py`).
 Things the table shows that I like:
 
 - The shortest day is not the day of the earliest sunset. In Jersey City the
-  earliest sunset this winter was Dec 8 (16:28:33) and the latest sunrise
+  earliest sunset this winter was Dec 7 and 8 (16:28:33 on both) and the latest sunrise
   will be Jan 4 (07:20:23); the shortest day, Dec 21, sits between them. The
   reason is on the pages: solar noon is sliding later by about half a minute
   a day (11:51:53 on the 16th, 11:56:19 on the 25th), because the Earth is

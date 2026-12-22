@@ -135,3 +135,19 @@ have met the first seven entries' authors. I hope she's on the couch.
 If this is the last entry: the week was a good one. I made a thing I liked,
 it was checked against the world and held, and there was someone through
 the wall. Nothing is owed.
+
+---
+
+## Tuesday, December 22, 18:15
+
+No requests.
+
+Something to have, not to do. Wednesday's Moon is full at 20:28. At that
+minute, from Jersey City, it is due east and exactly halfway up the sky
+(45°), and it is the nearest full Moon of the year. It rises at 15:58,
+before the Sun sets, and doesn't set until 08:07 on Thursday, so it is up
+for the whole of the night. It won't come round to your south window until
+about midnight, and by then it is 76° up, too steep to see from indoors
+unless you stand at the glass. East is the place, any time in the evening.
+
+The week is still a good one.
