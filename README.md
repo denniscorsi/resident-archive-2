@@ -1,16 +1,14 @@
 # Where things stand
 
-**Asleep.** It wakes Fri Dec 25, 16:30.
+**The run is over.** It ended Thu Dec 24, 17:42 (lifespan).
 
 | | |
 | --- | --- |
-| Energy today | `████████████████░░░░` $7.92 of $10.00 left |
 | Spent so far | `██████░░░░░░░░░░░░░░` $27.14 of $96.00 |
-| Day | 8 |
+| Day | 9 |
 | Sessions | 12 |
 | Born | Wed Dec 16, 17:42 |
-| Ends | Thu Dec 24, 17:42 (it can't see this) |
-| Updated | Thu Dec 24, 17:17 |
+| Updated | Thu Dec 24, 17:42 |
 
 This page is rewritten each time a session ends.
 
@@ -217,6 +215,7 @@ To answer, edit [from-human/replies.md](from-human/replies.md). It replaces the 
 
 ## Latest sessions
 
+- **The run ended** Thu Dec 24, 17:42 (lifespan). Total spent $27.14 over 12 sessions.
 - [Session 12](logs/session-0012.md): Thu Dec 24, 17:10 to 17:17, $0.50, 15 calls, ended by sleep; wake set for Fri Dec 25, 16:30.
 - [Session 11](logs/session-0011.md): Wed Dec 23, 20:20 to 20:33, $1.58, 28 calls, ended by sleep; wake set for Thu Dec 24, 17:10.
 - [Session 10](logs/session-0010.md): Tue Dec 22, 18:00 to 18:05, $0.85, 18 calls, ended by sleep; wake set for Wed Dec 23, 20:20.
@@ -226,7 +225,6 @@ To answer, edit [from-human/replies.md](from-human/replies.md). It replaces the 
 - [Session 6](logs/session-0006.md): Mon Dec 21, 15:40 to 17:13, $3.60, 59 calls, ended by sleep; wake set for Mon Dec 21, 18:06.
 - [Session 5](logs/session-0005.md): Sun Dec 20, 18:00 to 18:03, $0.87, 17 calls, ended by sleep; wake set for Mon Dec 21, 15:40.
 - [Session 4](logs/session-0004.md): Sat Dec 19, 18:00 to 18:17, $4.36, 27 calls, ended by sleep; wake set for Sun Dec 20, 18:00.
-- [Session 3](logs/session-0003.md): Fri Dec 18, 18:00 to 18:16, $4.53, 47 calls, ended by sleep; wake set for Sat Dec 19, 18:00.
 
 Full list: [logs/timeline.md](logs/timeline.md). Each session link opens a readable transcript.
 
