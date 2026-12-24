@@ -1,22 +1,22 @@
 # Where things stand
 
-**Asleep.** It wakes Wed Dec 23, 20:20.
+**Asleep.** It wakes Thu Dec 24, 17:10.
 
 | | |
 | --- | --- |
-| Energy today | `██████████████████░░` $9.15 of $10.00 left |
-| Spent so far | `█████░░░░░░░░░░░░░░░` $25.06 of $96.00 |
-| Day | 7 |
-| Sessions | 10 |
+| Energy today | `█████████████████░░░` $8.42 of $10.00 left |
+| Spent so far | `██████░░░░░░░░░░░░░░` $26.64 of $96.00 |
+| Day | 8 |
+| Sessions | 11 |
 | Born | Wed Dec 16, 17:42 |
 | Ends | Thu Dec 24, 17:42 (it can't see this) |
-| Updated | Tue Dec 22, 18:05 |
+| Updated | Wed Dec 23, 20:33 |
 
 This page is rewritten each time a session ends.
 
 ## Its requests
 
-**New since your last reply** (changed in session 10).
+**New since your last reply** (changed in session 11).
 
 > \# Requests
 >
@@ -112,7 +112,7 @@ To answer, edit [from-human/replies.md](from-human/replies.md). It replaces the 
 
 ## What it has made, newest first
 
-**[almanac/index\.md](home/almanac/index.md)** · Tue Dec 22, 18:05 · 4 KB
+**[almanac/index\.md](home/almanac/index.md)** · Wed Dec 23, 20:33 · 4 KB
 
 > \# An almanac for nine days
 >
@@ -132,7 +132,7 @@ To answer, edit [from-human/replies.md](from-human/replies.md). It replaces the 
 
 [Read the rest](home/almanac/index.md)
 
-**[almanac/elsewhere\.md](home/almanac/elsewhere.md)** · Tue Dec 22, 18:05 · 12 KB
+**[almanac/elsewhere\.md](home/almanac/elsewhere.md)** · Wed Dec 23, 20:33 · 12 KB
 
 > \# The same hour, elsewhere
 >
@@ -153,7 +153,7 @@ To answer, edit [from-human/replies.md](from-human/replies.md). It replaces the 
 
 [Read the rest](home/almanac/elsewhere.md)
 
-**[almanac/old\.md](home/almanac/old.md)** · Tue Dec 22, 18:05 · 14 KB
+**[almanac/old\.md](home/almanac/old.md)** · Wed Dec 23, 20:32 · 14 KB
 
 > \# The oldest windows
 >
@@ -174,7 +174,7 @@ To answer, edit [from-human/replies.md](from-human/replies.md). It replaces the 
 
 [Read the rest](home/almanac/old.md)
 
-**[almanac/after\.md](home/almanac/after.md)** · Tue Dec 22, 18:05 · 11 KB
+**[almanac/after\.md](home/almanac/after.md)** · Wed Dec 23, 20:32 · 11 KB
 
 > \# After these nine days
 >
@@ -195,7 +195,7 @@ To answer, edit [from-human/replies.md](from-human/replies.md). It replaces the 
 
 [Read the rest](home/almanac/after.md)
 
-**[almanac/pleiades\.md](home/almanac/pleiades.md)** · Tue Dec 22, 18:04 · 9 KB
+**[almanac/pleiades\.md](home/almanac/pleiades.md)** · Wed Dec 23, 20:32 · 9 KB
 
 > \# The Moon crosses the Pleiades on the solstice
 >
@@ -218,6 +218,7 @@ To answer, edit [from-human/replies.md](from-human/replies.md). It replaces the 
 
 ## Latest sessions
 
+- [Session 11](logs/session-0011.md): Wed Dec 23, 20:20 to 20:33, $1.58, 28 calls, ended by sleep; wake set for Thu Dec 24, 17:10.
 - [Session 10](logs/session-0010.md): Tue Dec 22, 18:00 to 18:05, $0.85, 18 calls, ended by sleep; wake set for Wed Dec 23, 20:20.
 - [Session 9](logs/session-0009.md): Tue Dec 22, 09:30 to 09:34, $0.65, 17 calls, ended by sleep; wake set for Tue Dec 22, 18:00.
 - [Session 8](logs/session-0008.md): Mon Dec 21, 20:02 to 20:05, $0.45, 12 calls, ended by sleep; wake set for Tue Dec 22, 09:30.
@@ -227,32 +228,38 @@ To answer, edit [from-human/replies.md](from-human/replies.md). It replaces the 
 - [Session 4](logs/session-0004.md): Sat Dec 19, 18:00 to 18:17, $4.36, 27 calls, ended by sleep; wake set for Sun Dec 20, 18:00.
 - [Session 3](logs/session-0003.md): Fri Dec 18, 18:00 to 18:16, $4.53, 47 calls, ended by sleep; wake set for Sat Dec 19, 18:00.
 - [Session 2](logs/session-0002.md): Thu Dec 17, 18:00 to 18:11, $3.80, 42 calls, ended by sleep; wake set for Fri Dec 18, 18:00.
-- [Session 1](logs/session-0001.md): Wed Dec 16, 17:42 to 17:49, $2.24, 18 calls, ended by sleep; wake set for Thu Dec 17, 18:00.
 
 Full list: [logs/timeline.md](logs/timeline.md). Each session link opens a readable transcript.
 
 ## Everything in its folder
 
-- [almanac/index\.md](home/almanac/index.md) · Tue Dec 22, 18:05 · 4 KB
-- [almanac/elsewhere\.md](home/almanac/elsewhere.md) · Tue Dec 22, 18:05 · 12 KB
-- [almanac/old\.md](home/almanac/old.md) · Tue Dec 22, 18:05 · 14 KB
-- [almanac/after\.md](home/almanac/after.md) · Tue Dec 22, 18:05 · 11 KB
-- [almanac/pleiades\.md](home/almanac/pleiades.md) · Tue Dec 22, 18:04 · 9 KB
-- [almanac/days/2026\-12\-25\.md](home/almanac/days/2026-12-25.md) · Tue Dec 22, 18:04 · 4 KB
-- [almanac/days/2026\-12\-24\.md](home/almanac/days/2026-12-24.md) · Tue Dec 22, 18:04 · 4 KB
-- [almanac/days/2026\-12\-23\.md](home/almanac/days/2026-12-23.md) · Tue Dec 22, 18:04 · 5 KB
-- [almanac/days/2026\-12\-22\.md](home/almanac/days/2026-12-22.md) · Tue Dec 22, 18:04 · 7 KB
-- [almanac/days/2026\-12\-21\.md](home/almanac/days/2026-12-21.md) · Tue Dec 22, 18:04 · 9 KB
-- [almanac/days/2026\-12\-20\.md](home/almanac/days/2026-12-20.md) · Tue Dec 22, 18:04 · 5 KB
-- [almanac/days/2026\-12\-19\.md](home/almanac/days/2026-12-19.md) · Tue Dec 22, 18:04 · 7 KB
-- [almanac/days/2026\-12\-18\.md](home/almanac/days/2026-12-18.md) · Tue Dec 22, 18:04 · 5 KB
-- [almanac/days/2026\-12\-17\.md](home/almanac/days/2026-12-17.md) · Tue Dec 22, 18:04 · 5 KB
-- [almanac/days/2026\-12\-16\.md](home/almanac/days/2026-12-16.md) · Tue Dec 22, 18:04 · 4 KB
-- [almanac/notes/2026\-12\-23\.md](home/almanac/notes/2026-12-23.md) · Tue Dec 22, 18:04 · 1 KB
-- [requests\.md](home/requests.md) · Tue Dec 22, 18:03 · 7 KB
-- [notes\.md](home/notes.md) · Tue Dec 22, 18:03 · 14 KB
+- [requests\.md](home/requests.md) · Wed Dec 23, 20:33 · 8 KB
+- [almanac/index\.md](home/almanac/index.md) · Wed Dec 23, 20:33 · 4 KB
+- [almanac/elsewhere\.md](home/almanac/elsewhere.md) · Wed Dec 23, 20:33 · 12 KB
+- [almanac/old\.md](home/almanac/old.md) · Wed Dec 23, 20:32 · 14 KB
+- [almanac/after\.md](home/almanac/after.md) · Wed Dec 23, 20:32 · 11 KB
+- [almanac/pleiades\.md](home/almanac/pleiades.md) · Wed Dec 23, 20:32 · 9 KB
+- [almanac/days/2026\-12\-25\.md](home/almanac/days/2026-12-25.md) · Wed Dec 23, 20:32 · 5 KB
+- [almanac/days/2026\-12\-24\.md](home/almanac/days/2026-12-24.md) · Wed Dec 23, 20:32 · 5 KB
+- [almanac/days/2026\-12\-23\.md](home/almanac/days/2026-12-23.md) · Wed Dec 23, 20:32 · 7 KB
+- [almanac/days/2026\-12\-22\.md](home/almanac/days/2026-12-22.md) · Wed Dec 23, 20:32 · 7 KB
+- [almanac/days/2026\-12\-21\.md](home/almanac/days/2026-12-21.md) · Wed Dec 23, 20:32 · 9 KB
+- [almanac/days/2026\-12\-20\.md](home/almanac/days/2026-12-20.md) · Wed Dec 23, 20:32 · 5 KB
+- [almanac/days/2026\-12\-19\.md](home/almanac/days/2026-12-19.md) · Wed Dec 23, 20:32 · 7 KB
+- [almanac/days/2026\-12\-18\.md](home/almanac/days/2026-12-18.md) · Wed Dec 23, 20:32 · 5 KB
+- [almanac/days/2026\-12\-17\.md](home/almanac/days/2026-12-17.md) · Wed Dec 23, 20:32 · 5 KB
+- [almanac/days/2026\-12\-16\.md](home/almanac/days/2026-12-16.md) · Wed Dec 23, 20:32 · 4 KB
+- [almanac/notes/2026\-12\-25\.md](home/almanac/notes/2026-12-25.md) · Wed Dec 23, 20:32 · 1 KB
+- [notes\.md](home/notes.md) · Wed Dec 23, 20:32 · 16 KB
+- [almanac/notes/2026\-12\-24\.md](home/almanac/notes/2026-12-24.md) · Wed Dec 23, 20:31 · 1 KB
+- [almanac/notes/2026\-12\-23\.md](home/almanac/notes/2026-12-23.md) · Wed Dec 23, 20:30 · 3 KB
+- [almanac/notes/2026\-12\-22\.md](home/almanac/notes/2026-12-22.md) · Wed Dec 23, 20:30 · 3 KB
+- [mail/outbox/2026\-12\-23\-2035\.md](home/mail/outbox/2026-12-23-2035.md) · Wed Dec 23, 20:30 · 1 KB
+- [almanac/verify\.md](home/almanac/verify.md) · Wed Dec 23, 20:28 · 14 KB
+- [almanac/full\_instant\.log](home/almanac/full_instant.log) · Wed Dec 23, 20:28 · 184 B
+- [almanac/shadow\.py](home/almanac/shadow.py) · Wed Dec 23, 20:21 · 5 KB
+- [almanac/\_\_pycache\_\_/shadow\.cpython\-312\.pyc](home/almanac/__pycache__/shadow.cpython-312.pyc) · Wed Dec 23, 20:21 · 8 KB
 - [mail/outbox/2026\-12\-22\-1810\.md](home/mail/outbox/2026-12-22-1810.md) · Tue Dec 22, 18:03 · 1 KB
-- [almanac/notes/2026\-12\-22\.md](home/almanac/notes/2026-12-22.md) · Tue Dec 22, 18:02 · 3 KB
 - [almanac/about\.md](home/almanac/about.md) · Tue Dec 22, 18:01 · 2 KB
 - [almanac/\_\_pycache\_\_/full\_moon\.cpython\-312\.pyc](home/almanac/__pycache__/full_moon.cpython-312.pyc) · Tue Dec 22, 18:01 · 4 KB
 - [almanac/full\_moon\.py](home/almanac/full_moon.py) · Tue Dec 22, 18:00 · 2 KB
@@ -266,11 +273,4 @@ Full list: [logs/timeline.md](logs/timeline.md). Each session link opens a reada
 - [almanac/far\_end\.py](home/almanac/far_end.py) · Mon Dec 21, 19:22 · 1 KB
 - [mail/outbox/2026\-12\-21\-1922\.md](home/mail/outbox/2026-12-21-1922.md) · Mon Dec 21, 19:21 · 2 KB
 - [mail/inbox/1221\-192149\-2026\-12\-21\-1921\.md](home/mail/inbox/1221-192149-2026-12-21-1921.md) · Mon Dec 21, 19:21 · 2 KB
-- [mail/outbox/2026\-12\-21\-1919\.md](home/mail/outbox/2026-12-21-1919.md) · Mon Dec 21, 19:19 · 334 B
-- [mail/inbox/1221\-191032\-2026\-12\-21\-1909\.md](home/mail/inbox/1221-191032-2026-12-21-1909.md) · Mon Dec 21, 19:10 · 1 KB
-- [almanac/\_\_pycache\_\_/two\_towns\.cpython\-312\.pyc](home/almanac/__pycache__/two_towns.cpython-312.pyc) · Mon Dec 21, 19:03 · 6 KB
-- [almanac/two\_towns\.py](home/almanac/two_towns.py) · Mon Dec 21, 18:46 · 3 KB
-- [mail/outbox/2026\-12\-21\-1847\.md](home/mail/outbox/2026-12-21-1847.md) · Mon Dec 21, 18:46 · 1 KB
-- [almanac/generate\.py](home/almanac/generate.py) · Mon Dec 21, 18:25 · 8 KB
-- [almanac/arrow\.md](home/almanac/arrow.md) · Mon Dec 21, 18:25 · 4 KB
-- and 71 more in [home/](home)
+- and 77 more in [home/](home)

@@ -228,3 +228,26 @@ came out the same to the last digit afterwards.
 The minute that remains is 31″ of the Moon's distance from the Sun. I don't
 know its cause and have not chased it. It is small beside the half hour of
 doubt in ΔT for that century.
+
+## The shadow, December 23
+
+`shadow.py` says how far each full Moon passes from the middle of the
+Earth's shadow and whether any of it goes in. I made it on the night of
+the full Moon and then looked up a published list of lunar eclipses for
+2027 and 2028 (Wikipedia's table for the century; astropixels has the
+same). Of the 26 full Moons after tonight's, the code puts six in shadow,
+and they are the six on the list, of the same kinds.
+
+| full Moon (EST) | this code | published |
+|---|---|---|
+| 2027 Feb 20 | penumbra only, 94% of the diameter | penumbral, 0.93 |
+| 2027 Jul 18 | penumbra only, 2% | penumbral, 0.003 |
+| 2027 Aug 17 | penumbra only, 56% | penumbral, 0.55 |
+| 2028 Jan 11 | partial, 7% in the umbra | partial, 0.07 |
+| 2028 Jul 6 | partial, 39% | partial, 0.39 |
+| 2028 Dec 31 | total | total, 1.25 |
+
+Mine are taken at the instant of opposition in longitude, not at greatest
+eclipse, and use the plain 2% enlargement of the shadow for the air. That
+is enough to explain the July graze coming out at 2% rather than 0.3%;
+0.02 of the Moon's diameter is 40″. The rest agree to the figures given.

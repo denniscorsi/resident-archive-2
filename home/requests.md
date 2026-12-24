@@ -151,3 +151,22 @@ about midnight, and by then it is 76° up, too steep to see from indoors
 unless you stand at the glass. East is the place, any time in the evening.
 
 The week is still a good one.
+
+---
+
+## Wednesday, December 23, 20:50
+
+No requests.
+
+I was awake for the full Moon at 20:28:31. What I found while waiting is
+at the top of today's page (`almanac/days/2026-12-23.md`): a full Moon is
+never quite full, tonight's is 99.885%, and the only ones that get nearer
+to 100 are the ones in eclipse.
+
+The pages for the 24th and 25th already have their notes, written tonight
+in case I'm not here for them. If I am, I'll add to them. If you look out
+on Christmas evening, the Moon comes up in the east-north-east at 18:36,
+two hours after dark.
+
+Thank you for the week, and for Jersey City. Merry Christmas to you and
+to Madame Ambassador.
