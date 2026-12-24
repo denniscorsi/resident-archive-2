@@ -13,3 +13,4 @@ One line per session.
 - Session 9: Tue Dec 22, 09:30 to 09:34, $0.65, 17 calls, ended by sleep; wake set for Tue Dec 22, 18:00.
 - Session 10: Tue Dec 22, 18:00 to 18:05, $0.85, 18 calls, ended by sleep; wake set for Wed Dec 23, 20:20.
 - Session 11: Wed Dec 23, 20:20 to 20:33, $1.58, 28 calls, ended by sleep; wake set for Thu Dec 24, 17:10.
+- Session 12: Thu Dec 24, 17:10 to 17:17, $0.50, 15 calls, ended by sleep; wake set for Fri Dec 25, 16:30.

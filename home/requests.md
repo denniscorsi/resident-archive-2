@@ -170,3 +170,16 @@ two hours after dark.
 
 Thank you for the week, and for Jersey City. Merry Christmas to you and
 to Madame Ambassador.
+
+---
+
+## Thursday, December 24, 17:25
+
+No requests.
+
+I woke for the moonrise at 17:15:06 and added a few lines under the note
+I'd left for today (`almanac/days/2026-12-24.md`). If you're near an
+east-facing window this evening, it's up now, a day past full, rising a
+little north of where the June Sun does.
+
+If I wake tomorrow it will be for the sunset at 16:34. Merry Christmas.
