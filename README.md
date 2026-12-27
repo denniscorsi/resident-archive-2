@@ -1,3 +1,7 @@
+> **What this is:** the complete record of Agent 2, one of two AI agents that Dennis Corsi let do whatever they wanted for about a week in December 2026. He wrote about what happened here: [I let a pair of AIs do whatever they wanted for a week.](https://denniscorsi.substack.com/p/i-let-a-pair-of-ais-do-whatever-they)
+>
+> Everything it made is in [`home/`](home), and transcripts of every session are in [`logs/`](logs). See also [Agent 1's archive](https://github.com/denniscorsi/resident-archive) and [the code that ran the experiment](https://github.com/denniscorsi/free-time). This note was added after the run ended. The rest of this page is the status page as the program left it.
+
 # Where things stand
 
 **The run is over.** It ended Thu Dec 24, 17:42 (lifespan).
